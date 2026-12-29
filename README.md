@@ -1,4 +1,4 @@
-# bms-availability
+# rowhawk
 
 Checks BookMyShow every 2 minutes for the movies/theatres in
 [`watches.json`](watches.json) and emails you when:
@@ -246,7 +246,7 @@ failure just looks like "no shows yet," not an error.
    relying on the scheduled workflow.
 
 6. **Push to `main`** — once `watches.json` has real `event_code`/
-   `region_code` and the secrets are set, the `BMS availability check`
+   `region_code` and the secrets are set, the `rowhawk check`
    workflow starts on the next 30-minute cron tick. Start it right away
    from the Actions tab (`Run workflow` button — `workflow_dispatch` is
    enabled); it then keeps itself going.
